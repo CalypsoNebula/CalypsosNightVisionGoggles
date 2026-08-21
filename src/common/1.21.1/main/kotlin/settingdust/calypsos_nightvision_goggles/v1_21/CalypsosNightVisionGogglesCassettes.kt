@@ -1,8 +1,8 @@
 package settingdust.calypsos_nightvision_goggles.v1_21
 
 import net.mehvahdjukaar.vista.VistaMod
-import net.mehvahdjukaar.vista.common.CassetteItem
-import net.mehvahdjukaar.vista.common.CassetteTape
+import net.mehvahdjukaar.vista.common.cassette.CassetteItem
+import net.mehvahdjukaar.vista.common.cassette.CassetteTape
 import net.minecraft.core.Registry
 import net.minecraft.core.registries.BuiltInRegistries
 import net.minecraft.core.registries.Registries

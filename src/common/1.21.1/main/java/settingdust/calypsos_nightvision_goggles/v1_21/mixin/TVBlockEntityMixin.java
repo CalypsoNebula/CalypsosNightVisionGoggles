@@ -2,8 +2,8 @@ package settingdust.calypsos_nightvision_goggles.v1_21.mixin;
 
 import com.llamalad7.mixinextras.injector.wrapmethod.WrapMethod;
 import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
-import net.mehvahdjukaar.vista.common.CassetteItem;
-import net.mehvahdjukaar.vista.common.TVBlockEntity;
+import net.mehvahdjukaar.vista.common.cassette.CassetteItem;
+import net.mehvahdjukaar.vista.common.tv.TVBlockEntity;
 import net.minecraft.world.item.ItemStack;
 import org.spongepowered.asm.mixin.Mixin;
 
