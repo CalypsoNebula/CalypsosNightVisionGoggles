@@ -317,12 +317,12 @@ dependencyResolutionManagement.versionCatalogs.create("catalog") {
         id = "vista",
         artifact = "vista_tv",
         mcVersionToVersion = mapOf(
-            "1.21" to "1.0.9"
+            "1.21.1" to "5.0.0"
         ),
         versionFormat = VersionFormats.mcDashVersion,
         mapping = listOf(
             VariantMapping(
-                "1.21", mapOf(
+                "1.21.1", mapOf(
                     "fabric" to VariantConfig(versionTransformer = VersionTransformers.versionDashLoader),
                     "neoforge" to VariantConfig(versionTransformer = VersionTransformers.versionDashLoader)
                 )
@@ -334,12 +334,12 @@ dependencyResolutionManagement.versionCatalogs.create("catalog") {
         id = "moonlight",
         group = "net.mehvahdjukaar",
         mcVersionToVersion = mapOf(
-            "1.21" to "2.28.2"
+            "1.21.1" to "3.3.0"
         ),
         versionFormat = VersionFormats.mcDashVersion,
         mapping = listOf(
             VariantMapping(
-                "1.21", mapOf(
+                "1.21.1", mapOf(
                     "fabric" to VariantConfig(artifactTransformer = ArtifactTransformers.artifactDashLoader),
                     "neoforge" to VariantConfig(artifactTransformer = ArtifactTransformers.artifactDashLoader,)
                 )
